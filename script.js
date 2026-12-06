@@ -10,7 +10,7 @@ document.documentElement.classList.add("js");
    Ejemplo Venezuela: 584141234567
    --------------------------------------------------------- */
 const CONFIG = {
-  whatsapp: "584140000000", // <-- REEMPLAZA por tu número real
+  whatsapp: "584265709091", // WhatsApp de Salas JR Shop (+58 426 570 9091)
   currency: "$",
   shopName: "Salas JR Shop",
 };
