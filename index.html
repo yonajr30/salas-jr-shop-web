@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#070707" />
+  <title>Salas JR Shop — Moda &amp; Estilo</title>
+  <meta name="description" content="Salas JR Shop: ropa casual con estilo. Camisas, franelas, jeans, vestidos, sudaderas y gorras. Pide por WhatsApp con envío nacional." />
+  <link rel="icon" type="image/svg+xml" href="assets/logo-mark.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#inicio" aria-label="Salas JR Shop - Inicio">
+      <img src="assets/logo-mark.svg" alt="" class="brand-mark" />
+      <span class="brand-text">SALAS JR <em>SHOP</em></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#catalogo">Catálogo</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#contacto">Contacto</a>
+      <a class="btn btn-gold mobile-only" data-wa="Hola Salas JR Shop 👋, quiero información sobre sus productos.">WhatsApp</a>
+    </nav>
+
+    <a class="btn btn-gold nav-cta" data-wa="Hola Salas JR Shop 👋, quiero información sobre sus productos.">WhatsApp</a>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="hero-inner">
+        <div class="hero-copy reveal">
+          <span class="eyebrow"><span class="dot"></span> Moda &amp; Estilo · Nueva colección</span>
+          <h1>Viste con <span class="gold-text">actitud</span><br />y <span class="gold-text">estilo</span> todos los días.</h1>
+          <p class="lead">Ropa casual de calidad a buen precio. Atención directa por WhatsApp, envíos nacionales y cambios sin complicaciones.</p>
+          <div class="hero-actions">
+            <a href="#catalogo" class="btn btn-gold">Ver catálogo</a>
+            <a class="btn btn-ghost" data-wa="Hola Salas JR Shop 👋, quiero hacer un pedido.">Pedir por WhatsApp</a>
+          </div>
+          <div class="hero-stats">
+            <div><strong>+6</strong><span>Prendas</span></div>
+            <div><strong>24h</strong><span>Respuesta</span></div>
+            <div><strong>100%</strong><span>Confianza</span></div>
+          </div>
+        </div>
+
+        <div class="hero-art reveal">
+          <div class="emblem-glow" aria-hidden="true"></div>
+          <div class="emblem-ring" aria-hidden="true"></div>
+          <img src="assets/logo-mark.svg" alt="Emblema Salas JR Shop" class="emblem-img" />
+          <span class="float-chip chip-1">Envíos nacionales</span>
+          <span class="float-chip chip-2">Pago móvil</span>
+          <span class="float-chip chip-3">Cambios 7 días</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Envíos nacionales</span><span class="sep">✦</span>
+        <span>Delivery en la ciudad</span><span class="sep">✦</span>
+        <span>Pago móvil y tarjeta</span><span class="sep">✦</span>
+        <span>Cambios en 7 días</span><span class="sep">✦</span>
+        <span>Atención personalizada</span><span class="sep">✦</span>
+        <span>Envíos nacionales</span><span class="sep">✦</span>
+        <span>Delivery en la ciudad</span><span class="sep">✦</span>
+        <span>Pago móvil y tarjeta</span><span class="sep">✦</span>
+        <span>Cambios en 7 días</span><span class="sep">✦</span>
+        <span>Atención personalizada</span><span class="sep">✦</span>
+      </div>
+    </div>
+
+    <!-- CATALOGO -->
+    <section id="catalogo" class="section catalog">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="dot"></span> Catálogo</span>
+        <h2>Nuestra <span class="gold-text">colección</span></h2>
+        <p>Elige tu prenda y pídela por WhatsApp en segundos.</p>
+      </div>
+      <div class="filters" id="filters" role="tablist" aria-label="Filtrar por categoría"></div>
+      <div class="grid" id="productGrid"></div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="section about">
+      <div class="about-grid">
+        <div class="about-copy reveal">
+          <span class="eyebrow"><span class="dot"></span> Nosotros</span>
+          <h2>Estilo que se siente <span class="gold-text">premium</span>.</h2>
+          <p>En <strong>Salas JR Shop</strong> creemos que verse bien no tiene que ser caro. Seleccionamos prendas cómodas, versátiles y con actitud para tu día a día.</p>
+          <p>Te atendemos como te gusta: rápido, claro y directo por WhatsApp.</p>
+          <ul class="checks">
+            <li>Prendas seleccionadas una por una</li>
+            <li>Asesoría de tallas y estilos</li>
+            <li>Empaque cuidado y entrega puntual</li>
+          </ul>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M1 4h13v11H1z"/><path d="M14 8h4l3 4v3h-7z"/><circle cx="5.5" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg>
+            </div>
+            <h3>Envíos</h3>
+            <p>Delivery en la ciudad y envíos nacionales a todo el país.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+            </div>
+            <h3>Pagos</h3>
+            <p>Efectivo, transferencia, pago móvil y tarjeta.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/><path d="M3 21v-5h5"/></svg>
+            </div>
+            <h3>Cambios</h3>
+            <p>Cambia tu prenda dentro de los 7 días, sin complicaciones.</p>
+          </article>
+          <article class="feature reveal">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Atención</h3>
+            <p>Respuesta directa por WhatsApp, de lunes a sábado.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESEÑAS -->
+    <section class="section reviews">
+      <div class="section-head reveal">
+        <span class="eyebrow"><span class="dot"></span> Testimonios</span>
+        <h2>Clientes que <span class="gold-text">repiten</span></h2>
+      </div>
+      <div class="review-grid">
+        <article class="review reveal">
+          <div class="stars">★★★★★</div>
+          <p>“La ropa llegó rápido y tal cual las fotos. Atención de 10.”</p>
+          <span class="review-author">— Andrea M.</span>
+        </article>
+        <article class="review reveal">
+          <div class="stars">★★★★★</div>
+          <p>“Buenas telas y precios justos. Ya hice mi segundo pedido.”</p>
+          <span class="review-author">— Luis R.</span>
+        </article>
+        <article class="review reveal">
+          <div class="stars">★★★★★</div>
+          <p>“Me ayudaron a elegir la talla por WhatsApp. Súper recomendados.”</p>
+          <span class="review-author">— Daniela P.</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section contact">
+      <div class="contact-card reveal">
+        <div class="contact-copy">
+          <span class="eyebrow"><span class="dot"></span> Contacto</span>
+          <h2>Haz tu pedido <span class="gold-text">hoy</span></h2>
+          <p>Escríbenos por WhatsApp y te ayudamos a elegir talla y estilo. También puedes retirar en tienda.</p>
+          <a class="btn btn-gold" data-wa="Hola Salas JR Shop 👋, quiero hacer un pedido.">Escribir por WhatsApp</a>
+        </div>
+        <div class="contact-info">
+          <div class="info-row">
+            <span class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </span>
+            <div><strong>Horario</strong><p>Lunes a sábado · 9:00 a 19:00</p></div>
+          </div>
+          <div class="info-row">
+            <span class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 6-9 12-9 12s-9-6-9-12a9 9 0 0 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <div><strong>Ubicación</strong><p>Av. Principal, Local 12</p></div>
+          </div>
+          <div class="info-row">
+            <span class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+            </span>
+            <div><strong>Pagos</strong><p>Efectivo · Transferencia · Pago móvil · Tarjeta</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="Salas JR Shop" class="footer-logo" />
+        <p>Moda casual con actitud. Hecho para verte bien todos los días.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Salas JR Shop. Todos los derechos reservados.</span>
+      <span class="footer-tag">Negro · Blanco · Dorado</span>
+    </div>
+  </footer>
+
+  <a class="float-wa" data-wa="Hola Salas JR Shop 👋, quiero información." aria-label="Escribir por WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

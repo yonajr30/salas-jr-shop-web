@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Salas JR Shop">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8e39a"/>
+      <stop offset="0.45" stop-color="#d4af37"/>
+      <stop offset="1" stop-color="#9c7a1e"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="128" cy="128" r="122" fill="#0b0b0b"/>
+  <circle cx="128" cy="128" r="122" fill="none" stroke="url(#gold)" stroke-width="4"/>
+  <circle cx="128" cy="128" r="110" fill="none" stroke="url(#gold)" stroke-width="1.5" opacity="0.55"/>
+
+  <!-- Corona -->
+  <path d="M82 148 L82 108 L104 124 L128 90 L152 124 L174 108 L174 148 Z" fill="url(#gold)"/>
+  <circle cx="82" cy="108" r="6" fill="#f8e39a"/>
+  <circle cx="128" cy="90" r="7" fill="#f8e39a"/>
+  <circle cx="174" cy="108" r="6" fill="#f8e39a"/>
+  <rect x="82" y="150" width="92" height="10" rx="5" fill="url(#gold)"/>
+
+  <!-- Monograma -->
+  <text x="128" y="206" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="#ffffff" letter-spacing="3">SJR</text>
+  <text x="128" y="232" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" fill="url(#gold)" letter-spacing="7">SHOP</text>
+</svg>
