@@ -10,10 +10,22 @@ SalasJRShopWeb/
 ├── styles.css          → Diseño (negro, blanco y dorado)
 ├── script.js           → Catálogo, filtros y pedidos por WhatsApp
 ├── assets/
-│   ├── logo.svg        → Logo horizontal (emblema + nombre)
-│   └── logo-mark.svg   → Emblema cuadrado (favicon e ícono)
+│   ├── logo.png        → Logo principal (corona + SJR STORE)
+│   ├── logo-mark.png   → Corona dorada (ícono del encabezado)
+│   └── favicon.png     → Ícono del navegador
 └── .vscode/            → Configuración para Visual Studio Code
 ```
+
+## 🎨 Logo
+
+El logo es el diseño graffiti del dueño (corona dorada + **SJR STORE**), adaptado
+a fondo transparente y a la paleta de la web:
+
+- `assets/logo.png` → logo completo (encabezado, portada y pie).
+- `assets/logo-mark.png` → corona (ícono).
+- `assets/favicon.png` → ícono del navegador.
+
+Para cambiarlo, reemplaza esos tres archivos manteniendo los nombres.
 
 ## ⚠️ Paso 1: pon tu número de WhatsApp
 

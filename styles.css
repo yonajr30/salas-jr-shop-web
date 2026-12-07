@@ -99,29 +99,10 @@ a {
   flex-shrink: 0;
 }
 
-.brand-mark {
-  width: 44px;
-  height: 44px;
-  filter: drop-shadow(0 0 10px rgba(212, 175, 55, 0.25));
-}
-
-.brand-text {
-  font-family: var(--font-display);
-  font-size: 1.02rem;
-  letter-spacing: 0.16em;
-  color: #fff;
-  font-weight: 700;
-  line-height: 1.05;
-}
-
-.brand-text em {
-  color: var(--gold);
-  font-style: normal;
-  font-family: var(--font-body);
-  font-size: 0.6em;
-  letter-spacing: 0.34em;
-  display: block;
-  margin-top: 3px;
+.brand-logo {
+  height: 58px;
+  width: auto;
+  filter: drop-shadow(0 0 14px rgba(212, 175, 55, 0.22));
 }
 
 .nav-links {
@@ -322,42 +303,42 @@ a {
   position: relative;
   display: grid;
   place-items: center;
-  min-height: 430px;
+  min-height: 500px;
 }
 
 .emblem-glow {
   position: absolute;
-  width: 380px;
-  height: 380px;
+  width: 520px;
+  height: 520px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(212, 175, 55, 0.28), transparent 62%);
-  filter: blur(8px);
+  background: radial-gradient(circle, rgba(212, 175, 55, 0.24), transparent 62%);
+  filter: blur(10px);
   animation: pulse 5s ease-in-out infinite;
 }
 
 .emblem-ring {
   position: absolute;
-  width: 400px;
-  height: 400px;
+  width: 560px;
+  height: 560px;
   border-radius: 50%;
-  border: 1px solid rgba(212, 175, 55, 0.18);
+  border: 1px solid rgba(212, 175, 55, 0.16);
 }
 
 .emblem-ring::before {
   content: "";
   position: absolute;
-  inset: 26px;
+  inset: 40px;
   border-radius: 50%;
-  border: 1px dashed rgba(212, 175, 55, 0.13);
+  border: 1px dashed rgba(212, 175, 55, 0.11);
 }
 
 .emblem-img {
-  width: min(330px, 72vw);
+  width: min(540px, 86vw);
   height: auto;
   position: relative;
-  filter: drop-shadow(0 24px 60px rgba(0, 0, 0, 0.6));
+  filter: drop-shadow(0 24px 60px rgba(0, 0, 0, 0.65))
+    drop-shadow(0 0 42px rgba(212, 175, 55, 0.16));
   animation: float 6s ease-in-out infinite;
-  border-radius: 50%;
 }
 
 .float-chip {
@@ -387,20 +368,20 @@ a {
 }
 
 .chip-1 {
-  top: 8%;
-  left: 0;
+  top: 3%;
+  left: -2%;
   animation: float 5s ease-in-out infinite;
 }
 
 .chip-2 {
-  bottom: 16%;
-  right: 0;
+  bottom: 10%;
+  right: -2%;
   animation: float 6.5s ease-in-out infinite;
 }
 
 .chip-3 {
-  bottom: 3%;
-  left: 10%;
+  bottom: -1%;
+  left: 8%;
   animation: float 7s ease-in-out infinite;
 }
 
@@ -888,7 +869,7 @@ a {
 }
 
 .footer-logo {
-  width: 220px;
+  width: 260px;
   height: auto;
   margin-bottom: 16px;
 }
@@ -1001,23 +982,27 @@ a {
     padding-top: 116px;
   }
 
+  .brand-logo {
+    height: 48px;
+  }
+
   .hero-art {
-    min-height: 340px;
+    min-height: 380px;
     order: -1;
   }
 
   .emblem-img {
-    width: min(258px, 64vw);
+    width: min(420px, 90vw);
   }
 
   .emblem-ring {
-    width: 320px;
-    height: 320px;
+    width: 440px;
+    height: 440px;
   }
 
   .emblem-glow {
-    width: 300px;
-    height: 300px;
+    width: 380px;
+    height: 380px;
   }
 
   .about-grid {
@@ -1092,7 +1077,7 @@ a {
   .chip-2 { right: -4px; }
 
   .footer-logo {
-    width: 190px;
+    width: 220px;
   }
 }
 
