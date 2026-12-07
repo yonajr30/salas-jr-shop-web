@@ -18,8 +18,8 @@ SalasJRShopWeb/
 
 ## 🎨 Logo
 
-El logo es el diseño graffiti del dueño (corona dorada + **SJR STORE**), adaptado
-a fondo transparente y a la paleta de la web:
+El logo es el diseño graffiti del dueño: **corona dorada**, **SJR con alas en
+blanco** y **STORE blanco con contorno dorado**, adaptado a fondo transparente:
 
 - `assets/logo.png` → logo completo (encabezado, portada y pie).
 - `assets/logo-mark.png` → corona (ícono).
